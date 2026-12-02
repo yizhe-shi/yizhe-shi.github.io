@@ -10,7 +10,7 @@ redirect_from:
 
 欢迎访问我的个人主页！
 
-我是**史一哲**，目前是华东师范大学软件工程学院晨晖学者。博士期间就读于复旦大学[系统软件与安全实验室](https://security.fudan.edu.cn/)，师从[杨哲慜副教授](https://yangzhemin.github.io/)和[杨珉教授](https://scholar.google.com/citations?user=UnKf9FIAAAAJ&hl=en)。
+我是**史一哲**，目前是[华东师范大学软件工程学院晨晖学者](https://faculty.ecnu.edu.cn/_s43/syz2/main.psp)。博士期间就读于复旦大学[系统软件与安全实验室](https://security.fudan.edu.cn/)，师从[杨哲慜副教授](https://yangzhemin.github.io/)和[杨珉教授](https://scholar.google.com/citations?user=UnKf9FIAAAAJ&hl=en)。
 
 我的研究方向主要包括 **软件可信分析**、**LLM/Agent 安全**、**移动安全**、**程序分析** 和 **隐私安全**。我的工作面向真实世界软件生态，研究工业软件、LLM/Agent 以及移动软件等存在的安全与可靠性问题，重点关注软件漏洞、运行故障、敏感信息泄露和恶意行为等风险。围绕这些问题，融合程序分析、自动化测试、形式化验证和大语言模型等技术，构建自动化、可扩展的软件分析与验证方法，以支持大规模安全检测、故障诊断和根因分析，推动软件系统实现安全可信。
 

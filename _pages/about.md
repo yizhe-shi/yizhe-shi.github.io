@@ -11,7 +11,7 @@ redirect_from:
 
 Welcome to my homepage!
 
-My name is **Yizhe Shi**. I have been an Assistant Professor (晨晖学者) at the Software Engineering Institute, East China Normal University since October 2026. My doctoral research at Fudan University was conducted in the [System Software and Security Laboratory](https://security.fudan.edu.cn/), advised by [Prof. Zhemin Yang](https://yangzhemin.github.io/) and [Prof. Min Yang](https://scholar.google.com/citations?user=UnKf9FIAAAAJ&hl=en).
+My name is **Yizhe Shi**. I have been an [Assistant Professor (晨晖学者)](https://faculty.ecnu.edu.cn/_s43/syz2/main.psp) at the Software Engineering Institute, East China Normal University since October 2026. My doctoral research at Fudan University was conducted in the [System Software and Security Laboratory](https://security.fudan.edu.cn/), advised by [Prof. Zhemin Yang](https://yangzhemin.github.io/) and [Prof. Min Yang](https://scholar.google.com/citations?user=UnKf9FIAAAAJ&hl=en).
 
 My research interests include **Software Trustworthiness**, **Mobile Security**, **LLM/Agent Security** and **Program Analysis**. My work focuses on real-world software ecosystems, including industrial software, LLM/Agent systems, and mobile applications.
 I investigate security, privacy, and reliability risk in these ecosystems, with a particular focus on software vulnerabilities, runtime failures, sensitive resource leakage, and malicious behavious.
